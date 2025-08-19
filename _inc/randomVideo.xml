@@ -2,7 +2,7 @@
 <theme>
 	<formatVersion>7</formatVersion>
 	<view name="system">
-		<video name="randomVideo" extra="true">
+		<video name="randomVideo" extra="true" ifSubeset="randomVideos:inFrame|onWall|asPaint|fullScreen|onlyAudio">
 			<linearSmooth>true</linearSmooth>
 			<default>./parts/noise.mp4</default>
 			<default ifSubset="randomVideos:inFrame">./parts/default.mp4</default>
@@ -98,16 +98,16 @@
 				<animation property="scale" from="1.2" to="1" mode="bump" duration="150" begin="550"/>
 			</storyboard>			
 		</video>
-		<video name="randomVideo" extra="true" ifSubset="randomVideosAudio:on">
+		<video name="randomVideo" extra="true" ifSubset="randomVideos:inFrame|onWall|asPaint|fullScreen,randomVideosAudio:on">
 			<audio>true</audio>
 		</video>
-		<video name="randomVideo" extra="true" ifSubset="randomVideosAudio:off">
+		<video name="randomVideo" extra="true" ifSubset="randomVideos:inFrame|onWall|asPaint|fullScreen,randomVideosAudio:off">
 			<audio>false</audio>
 		</video>
 		<video name="randomVideo" extra="true" ifSubset="randomVideos:onlyAudio">
 			<audio>true</audio>
 		</video>
-		<video name="randomVideo" extra="true">
+		<video name="randomVideo" extra="true" ifSubeset="randomVideos:inFrame|onWall|asPaint|fullScreen">
 			<saturation ifSubset="randomVideosSaturation:75%">0.75</saturation>
 			<saturation ifSubset="randomVideosSaturation:50%">0.50</saturation>
 			<saturation ifSubset="randomVideosSaturation:25%">0.25</saturation>
